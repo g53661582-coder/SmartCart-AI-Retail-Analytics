@@ -132,10 +132,77 @@ npm run dev
 
 ---
 
-##  Screenshots
+##  Project Screenshots
 
-Screenshots will be added in future updates.
+###  Login Page
 
+![Login Page](screenshots/login.png)
+
+---
+
+###  Home Page
+
+![Home Page](screenshots/Home%20page.png)
+
+---
+
+###  Products
+
+![Products](screenshots/Products.png)
+
+---
+
+###  Product Search
+
+![Product Search](screenshots/product%20search%20bar.png)
+
+---
+
+###  Shopping Cart
+
+![Shopping Cart](screenshots/cart.png)
+
+---
+
+###  Checkout Page
+
+![Checkout Page](screenshots/checkout.png)
+
+---
+
+###  Analytics Dashboard
+
+![Analytics Dashboard](screenshots/Analytics%20dashboard.png)
+
+---
+
+###  Sales Analysis
+
+![Sales Analysis](screenshots/Sales%20analysis.png)
+
+---
+
+###  Customer Analysis
+
+![Customer Analysis](screenshots/Customer%20Analysis.png)
+
+---
+
+###  Inventory Analysis
+
+![Inventory Analysis](screenshots/Inventory%20Analysis.png)
+
+---
+
+###  AI Analytics
+
+![AI Analytics](screenshots/AI%20Analytics.png)
+
+---
+
+###  Sales Prediction
+
+![Sales Prediction](screenshots/Sales%20Prediction.png)
 ##  Author
 
 **G. Vandana**
