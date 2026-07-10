@@ -2,46 +2,42 @@
 
 ##  Project Overview
 
-SmartCart is a full-stack AI-powered retail analytics project that combines an e-commerce website with an intelligent admin analytics dashboard. Customers can browse and purchase products, while administrators can monitor sales, inventory, customer behavior, and AI-generated business insights through an interactive dashboard.
 
-This project was developed as a real-world Data Analytics and Web Development project for vocational training and portfolio purposes.
+SmartCart is an AI-powered retail analytics project that combines a React-based e-commerce website with an intelligent admin analytics dashboard. Customers can browse products through the e-commerce interface, while administrators can analyze sales trends, inventory, customer insights, and business performance using an interactive analytics dashboard.
+
+The project is currently under development. The frontend and analytics dashboard are functional, while backend integration and database connectivity are being implemented.
 
 ---
 
 ##  Features
 
-### Customer Website
+###  Implemented
 
-* User Login
-* Product Categories
-* Product Search
-* Product Details
-* Shopping Cart
-* Checkout Page
-* Order Management
-* Responsive User Interface
+#### Customer Website
+- User Interface
+- Product Categories
+- Product Search
+- Product Details
+- Shopping Cart
+- Checkout UI
+- Responsive Design
 
-### Admin Dashboard
+#### Admin Dashboard
+- Dashboard Overview
+- Sales Analytics
+- Customer Analytics
+- Inventory Dashboard
+- AI Insights
+- Sales Prediction
+- Interactive Charts & Graphs
 
-* Dashboard Overview
-* Sales Analytics
-* Inventory Management
-* Customer Analytics
-* AI Insights
-* Sales Prediction
-* Interactive Charts & Graphs
-* Notification Panel
+###  In Progress
 
----
-
-##  AI Features
-
-* Sales Trend Analysis
-* Future Sales Prediction
-* Customer Purchase Analysis
-* Inventory Monitoring
-* Business Performance Dashboard
-* Data Visualization
+- User Authentication
+- Backend API Development
+- Database Integration
+- Order Management
+- Real-time Data Synchronization
 
 ---
 
@@ -54,14 +50,15 @@ This project was developed as a real-world Data Analytics and Web Development pr
 * Tailwind CSS
 * Vite
 
-### Backend
+### Backend (Work in Progress)
 
-* Flask
-* Python
+- Flask
+- Python
+- REST API Development (In Progress)
 
 ### Database
 
-* SQLite
+- SQLite (Integration in Progress)
 
 ### Analytics
 
@@ -75,62 +72,40 @@ This project was developed as a real-world Data Analytics and Web Development pr
 
 ##  Project Structure
 
-```
-SmartCart/
+```text
+SmartCart-AI-Retail-Analytics/
 │
-├── frontend/
-│   ├── Customer Website
-│   └── React Components
-│
-├── backend/
-│   ├── Flask APIs
-│   ├── Authentication
-│   └── Database
-│
-├── dashboard/
-│   ├── AI Analytics
-│   ├── Sales Prediction
-│   └── Visualization
-│
-├── database/
-│
+├── Smartcart Customer Website Final/
+├── Smartcart Admin Analytics Dashboard Final/
+├── Smartcart Backend/
 └── README.md
 ```
 
 ---
-
-##  How to Run
+## How to Run
 
 ### Clone Repository
 
 ```bash
-git clone https://github.com/your-username/SmartCart.git
+git clone https://github.com/g53661582-coder/SmartCart-AI-Retail-Analytics.git
 ```
 
-### Install Frontend
+### Run Customer Website
 
 ```bash
-cd frontend
+cd "Smartcart Customer Website Final"
 npm install
 npm run dev
-```
-
-### Install Backend
-
-```bash
-cd backend
-pip install -r requirements.txt
-python app.py
 ```
 
 ### Run Analytics Dashboard
 
 ```bash
-cd dashboard
+cd "Smartcart Admin Analytics Dashboard Final"
 streamlit run app.py
 ```
 
----
+> **Note:** Backend APIs are currently under development and are not fully integrated.
 
 ##  Modules
 
@@ -158,18 +133,7 @@ streamlit run app.py
 
 ##  Screenshots
 
-Add screenshots of:
-
-* Login Page
-* Customer Home Page
-* Product Page
-* Cart
-* Checkout
-* Admin Dashboard
-* AI Analytics
-* Sales Charts
-
----
+Screenshots will be added in future updates.
 
 ##  Author
 
@@ -181,11 +145,18 @@ Passionate about Data Analytics, AI, Machine Learning, and Full-Stack Web Develo
 
 ---
 
-##  Future Improvements
+## Future Improvements
 
-* Payment Gateway Integration
-* Recommendation System
-* Email Notifications
-* Real-time Analytics
-* Cloud Deployment
-* Advanced AI Models
+- Complete Backend Development
+- User Authentication
+- Database Integration
+- Payment Gateway
+- Recommendation System
+- Real-time Analytics
+- Cloud Deployment
+- Advanced AI Models
+ ---
+
+##  License
+
+This project is developed for educational and portfolio purposes.
