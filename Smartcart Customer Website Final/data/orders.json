@@ -841,5 +841,74 @@
         "description": "Your order has been placed successfully and is awaiting packaging."
       }
     ]
+  },
+  {
+    "id": "OD-1783683475079-4614",
+    "userId": "usr-customer",
+    "items": [
+      {
+        "productId": "wom-6",
+        "brand": "W",
+        "name": "W Women Printed Crepe Kurta & Palazzo Set",
+        "productName": "W Women Printed Crepe Kurta & Palazzo Set",
+        "image": "https://img.theloom.in/live/media/catalog/product/cache/62637a37cf1db60549d8015139aaf95f/l/s/lssaw202410_2__1.jpg",
+        "productImage": "https://img.theloom.in/live/media/catalog/product/cache/62637a37cf1db60549d8015139aaf95f/l/s/lssaw202410_2__1.jpg",
+        "price": 1799,
+        "quantity": 1,
+        "sellerName": "W Brand Store"
+      },
+      {
+        "productId": "wom-1",
+        "brand": "BIBA",
+        "name": "BIBA Women Cotton Anarkali Suit Set",
+        "productName": "BIBA Women Cotton Anarkali Suit Set",
+        "image": "https://www.biba.in/on/demandware.static/-/Sites-biba-product-catalog/default/dwe885f6af/images/ss24/skdrusticbuta9457ss24red_1.jpg",
+        "productImage": "https://www.biba.in/on/demandware.static/-/Sites-biba-product-catalog/default/dwe885f6af/images/ss24/skdrusticbuta9457ss24red_1.jpg",
+        "price": 2499,
+        "quantity": 1,
+        "sellerName": "BIBA Lifestyle Store"
+      },
+      {
+        "productId": "men-4",
+        "brand": "Puma",
+        "name": "Puma Active Poly Track Jacket",
+        "productName": "Puma Active Poly Track Jacket",
+        "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&auto=format&fit=crop&q=80",
+        "productImage": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&auto=format&fit=crop&q=80",
+        "price": 1999,
+        "quantity": 1,
+        "sellerName": "Puma Official Outlet"
+      }
+    ],
+    "shippingAddress": {
+      "id": "addr-1",
+      "name": "John Doe",
+      "phone": "+91 9876543210",
+      "street": "123, Prestige Towers, MG Road",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "zipCode": "560001",
+      "type": "Home",
+      "isDefault": true
+    },
+    "paymentMethod": "cod",
+    "paymentId": "PAY-1783683475074",
+    "subtotal": 6297,
+    "couponApplied": {
+      "code": "SMART50",
+      "discount": 50
+    },
+    "gst": 1124,
+    "deliveryCharges": 0,
+    "total": 7371,
+    "status": "Ordered",
+    "createdAt": "2026-07-10T11:37:55.079Z",
+    "trackingHistory": [
+      {
+        "status": "Ordered",
+        "timestamp": "2026-07-10T11:37:55.079Z",
+        "description": "Your order has been placed successfully and is awaiting packaging."
+      }
+    ]
   }
 ]
