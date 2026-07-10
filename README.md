@@ -102,7 +102,8 @@ npm run dev
 
 ```bash
 cd "Smartcart Admin Analytics Dashboard Final"
-streamlit run app.py
+npm install
+npm run dev
 ```
 
 > **Note:** Backend APIs are currently under development and are not fully integrated.
