@@ -1,0 +1,36 @@
+[
+  {
+    "id": "usr-admin",
+    "name": "SmartCart Admin",
+    "email": "admin@smartcart.com",
+    "role": "admin",
+    "savedAddresses": [],
+    "paymentMethods": []
+  },
+  {
+    "id": "usr-customer",
+    "name": "G.Vandana",
+    "email": "customer@smartcart.com",
+    "role": "customer",
+    "savedAddresses": [
+      {
+        "id": "addr-1",
+        "name": "John Doe",
+        "phone": "+91 9876543210",
+        "street": "123, Prestige Towers, MG Road",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "zipCode": "560001",
+        "type": "Home",
+        "isDefault": true
+      }
+    ],
+    "paymentMethods": [
+      {
+        "id": "pay-1",
+        "type": "upi",
+        "upiId": "johndoe@okaxis"
+      }
+    ]
+  }
+]

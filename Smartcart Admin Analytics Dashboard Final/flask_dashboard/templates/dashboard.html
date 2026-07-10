@@ -1,0 +1,605 @@
+{% extends "base.html" %}
+
+{% block title %}SmartCart AI Optimization Dashboard{% endblock %}
+
+{% block content %}
+<div class="space-y-6">
+
+    <!-- Premium Header Banner -->
+    <div class="bg-slate-900 text-white p-6 rounded-sm shadow-md border border-slate-800 relative overflow-hidden">
+        <div class="absolute right-0 top-0 opacity-10 pointer-events-none -translate-y-1/4 translate-x-1/4">
+            <i data-lucide="brain" class="w-96 h-96 text-blue-500"></i>
+        </div>
+        <div class="relative z-10 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+            <div>
+                <span class="text-[10px] text-blue-400 font-black uppercase tracking-widest flex items-center gap-1.5 mb-1.5">
+                    <i data-lucide="sparkles" class="w-3.5 h-3.5 text-yellow-400 fill-yellow-400/20"></i>
+                    SmartCart Neural Operations Hub
+                </span>
+                <h3 class="text-xl font-black text-white leading-tight">Advanced Retail AI Analytics & Insights</h3>
+                <p class="text-xs text-slate-400 max-w-2xl font-medium mt-1">
+                    Harnessing deep machine learning pipelines to synthesize store transactional logs. Experience future sales projections, categories demand forecasting, automated recommendation vectors, and inventory out-of-stock preventions.
+                </p>
+            </div>
+            <div class="bg-slate-800/80 border border-slate-700/50 px-4 py-2.5 rounded-sm shrink-0 flex items-center gap-3">
+                <div class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></div>
+                <div class="text-left">
+                    <p class="text-[9px] text-slate-400 font-extrabold uppercase tracking-wide">Model Pipeline</p>
+                    <p class="text-xs font-black text-white">Gemini-Pro-Retail v4.2 (Flask Mode)</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- AI Module Sub-navigation tabs -->
+    <div class="flex border-b border-slate-200 bg-white p-1 rounded-sm shadow-xs overflow-x-auto gap-1">
+        <button id="tab-btn-insights_trends" onclick="switchSubTab('insights_trends')" class="subtab-btn flex-1 text-left px-4 py-3 rounded-sm transition-all cursor-pointer border-none min-w-[200px] bg-slate-50 border-b-2 border-b-blue-600 shadow-xs">
+            <p class="text-xs font-black text-blue-600">🧠 Strategic Insights & Trends</p>
+            <p class="text-[9px] text-slate-400 font-bold mt-0.5 truncate">Real-time anomalies & search interest</p>
+        </button>
+        <button id="tab-btn-sales_growth" onclick="switchSubTab('sales_growth')" class="subtab-btn flex-1 text-left px-4 py-3 rounded-sm transition-all cursor-pointer border-none min-w-[200px] hover:bg-slate-50/50">
+            <p class="text-xs font-black text-slate-800">📈 Sales & Growth Projections</p>
+            <p class="text-[9px] text-slate-400 font-bold mt-0.5 truncate">Interactive simulation & actual vs forecasted</p>
+        </button>
+        <button id="tab-btn-demand_inventory" onclick="switchSubTab('demand_inventory')" class="subtab-btn flex-1 text-left px-4 py-3 rounded-sm transition-all cursor-pointer border-none min-w-[200px] hover:bg-slate-50/50">
+            <p class="text-xs font-black text-slate-800">📋 Demand & Stock Forecast</p>
+            <p class="text-[9px] text-slate-400 font-bold mt-0.5 truncate">Category demand index & depletion velocities</p>
+        </button>
+        <button id="tab-btn-recommendation_engine" onclick="switchSubTab('recommendation_engine')" class="subtab-btn flex-1 text-left px-4 py-3 rounded-sm transition-all cursor-pointer border-none min-w-[200px] hover:bg-slate-50/50">
+            <p class="text-xs font-black text-slate-800">🔌 Smart Recommendation Engine</p>
+            <p class="text-[9px] text-slate-400 font-bold mt-0.5 truncate">Association rules & bundle builder</p>
+        </button>
+    </div>
+
+    <!-- SUBTAB 1: STRATEGIC INSIGHTS & TRENDS -->
+    <div id="panel-insights_trends" class="subtab-panel space-y-6">
+        
+        <!-- Section Title Header -->
+        <div class="flex justify-between items-center bg-white p-4 border border-slate-200 rounded-sm shadow-xs">
+            <div>
+                <h4 class="text-xs font-black text-slate-900 uppercase tracking-wider">Dynamic Strategic Insights Panel</h4>
+                <p class="text-[10px] text-slate-500 font-bold mt-0.5">Automated diagnostic anomalies synthesized from real-time sales curves and shopping carts activity.</p>
+            </div>
+            <span class="text-[10px] bg-blue-50 text-blue-700 px-2.5 py-1 rounded-sm font-black uppercase tracking-wider border border-blue-100">6 Anomalies Generated</span>
+        </div>
+
+        <!-- The 5 Core AI Insight Cards requested by user + 1 extra -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5" id="insights-grid-container">
+            
+            <!-- Card 1: Future Sales Prediction -->
+            <div class="bg-white border border-slate-200 p-5 rounded-sm shadow-sm hover:border-blue-600 transition-all flex flex-col justify-between relative overflow-hidden">
+                <div class="absolute right-0 top-0 p-3 opacity-10">
+                    <i data-lucide="trending-up" class="w-16 h-16 text-emerald-500"></i>
+                </div>
+                <div class="space-y-3 relative z-10">
+                    <div class="flex justify-between items-center">
+                        <span class="bg-emerald-50 text-emerald-600 text-[9px] font-black uppercase px-2.5 py-1 rounded-sm tracking-wider border border-emerald-100 flex items-center gap-1">
+                            <i data-lucide="trending-up" class="w-3 h-3"></i>
+                            Growth Alert
+                        </span>
+                        <span class="text-[10px] font-bold text-slate-400">Confidence: 94.2%</span>
+                    </div>
+                    <h5 class="text-sm font-black text-slate-900 leading-snug">Sales are expected to increase next month.</h5>
+                    <p class="text-xs text-slate-500 font-medium leading-relaxed">
+                        Macroeconomic retail indicators, localized festive seasonality, and search-volume spikes project a <strong>+18.5% sales expansion</strong> across our catalog next month.
+                    </p>
+                </div>
+                <div class="pt-3 border-t border-slate-100 mt-4 flex justify-between items-center text-[10px] font-bold text-slate-400">
+                    <span>METRIC: +1.8x velocity</span>
+                    <button onclick="switchSubTab('sales_growth')" class="text-blue-600 hover:underline uppercase tracking-wider text-[9px] font-extrabold bg-transparent border-none cursor-pointer flex items-center gap-0.5">
+                        Simulate Forecast <i data-lucide="chevron-right" class="w-3 h-3"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Card 2: Highest Revenue generating category -->
+            <div class="bg-white border border-slate-200 p-5 rounded-sm shadow-sm hover:border-blue-600 transition-all flex flex-col justify-between relative overflow-hidden">
+                <div class="absolute right-0 top-0 p-3 opacity-10">
+                    <i data-lucide="laptop" class="w-16 h-16 text-blue-500"></i>
+                </div>
+                <div class="space-y-3 relative z-10">
+                    <div class="flex justify-between items-center">
+                        <span class="bg-blue-50 text-blue-700 text-[9px] font-black uppercase px-2.5 py-1 rounded-sm tracking-wider border border-blue-100 flex items-center gap-1">
+                            <i data-lucide="laptop" class="w-3 h-3"></i>
+                            Revenue Leader
+                        </span>
+                        <span class="text-[10px] font-bold text-slate-400">Confidence: 98.5%</span>
+                    </div>
+                    <h5 class="text-sm font-black text-slate-900 leading-snug">Laptops are the highest revenue generating category.</h5>
+                    <p class="text-xs text-slate-500 font-medium leading-relaxed">
+                        Laptops contributed <strong>32.5% of total store revenue</strong> this quarter, driven by MacBook Air and enterprise workstation upgrades. Margins remain stable.
+                    </p>
+                </div>
+                <div class="pt-3 border-t border-slate-100 mt-4 flex justify-between items-center text-[10px] font-bold text-slate-400">
+                    <span>SHARE: 32.5% of gross value</span>
+                    <button onclick="switchSubTab('insights_trends')" class="text-blue-600 hover:underline uppercase tracking-wider text-[9px] font-extrabold bg-transparent border-none cursor-pointer flex items-center gap-0.5">
+                        Deep Dive <i data-lucide="chevron-right" class="w-3 h-3"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Card 3: Cross-sell attachment -->
+            <div class="bg-white border border-slate-200 p-5 rounded-sm shadow-sm hover:border-blue-600 transition-all flex flex-col justify-between relative overflow-hidden">
+                <div class="absolute right-0 top-0 p-3 opacity-10">
+                    <i data-lucide="zap" class="w-16 h-16 text-violet-500"></i>
+                </div>
+                <div class="space-y-3 relative z-10">
+                    <div class="flex justify-between items-center">
+                        <span class="bg-violet-50 text-violet-600 text-[9px] font-black uppercase px-2.5 py-1 rounded-sm tracking-wider border border-violet-100 flex items-center gap-1">
+                            <i data-lucide="zap" class="w-3 h-3"></i>
+                            Cross-Sell Affinity
+                        </span>
+                        <span class="text-[10px] font-bold text-slate-400">Confidence: 87.1%</span>
+                    </div>
+                    <h5 class="text-sm font-black text-slate-900 leading-snug">Customers purchasing smartphones frequently purchase wireless earbuds.</h5>
+                    <p class="text-xs text-slate-500 font-medium leading-relaxed">
+                        Association mining discovered a <strong>42% cart overlap</strong>. Prompting wireless earbuds as a post-addition pop-up increases attachment rate by <strong>14.5%</strong>.
+                    </p>
+                </div>
+                <div class="pt-3 border-t border-slate-100 mt-4 flex justify-between items-center text-[10px] font-bold text-slate-400">
+                    <span>LIFT INDEX: 2.4x</span>
+                    <button onclick="switchSubTab('recommendation_engine')" class="text-blue-600 hover:underline uppercase tracking-wider text-[9px] font-extrabold bg-transparent border-none cursor-pointer flex items-center gap-0.5">
+                        Configure Rules <i data-lucide="chevron-right" class="w-3 h-3"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Card 4: Profitability Winner -->
+            <div class="bg-white border border-slate-200 p-5 rounded-sm shadow-sm hover:border-blue-600 transition-all flex flex-col justify-between relative overflow-hidden">
+                <div class="absolute right-0 top-0 p-3 opacity-10">
+                    <i data-lucide="award" class="w-16 h-16 text-amber-500"></i>
+                </div>
+                <div class="space-y-3 relative z-10">
+                    <div class="flex justify-between items-center">
+                        <span class="bg-amber-50 text-amber-600 text-[9px] font-black uppercase px-2.5 py-1 rounded-sm tracking-wider border border-amber-100 flex items-center gap-1">
+                            <i data-lucide="award" class="w-3 h-3"></i>
+                            Profitability Maxima
+                        </span>
+                        <span class="text-[10px] font-bold text-slate-400">Confidence: 95.3%</span>
+                    </div>
+                    <h5 class="text-sm font-black text-slate-900 leading-snug">Apple products generated maximum profit this month.</h5>
+                    <p class="text-xs text-slate-500 font-medium leading-relaxed">
+                        Apple accessories and hardware yielded a premium <strong>42.8% gross margin contribution</strong>, outpacing competitors. We suggest highlighting them in banners.
+                    </p>
+                </div>
+                <div class="pt-3 border-t border-slate-100 mt-4 flex justify-between items-center text-[10px] font-bold text-slate-400">
+                    <span>MARGIN: 42.8% Average</span>
+                    <button onclick="alert('Highlighting Apple products across front store banners...')" class="text-blue-600 hover:underline uppercase tracking-wider text-[9px] font-extrabold bg-transparent border-none cursor-pointer flex items-center gap-0.5">
+                        Boost Category <i data-lucide="chevron-right" class="w-3 h-3"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Card 5: Inventory depletion alert -->
+            <div class="bg-white border border-slate-200 p-5 rounded-sm shadow-sm hover:border-blue-600 transition-all flex flex-col justify-between relative overflow-hidden">
+                <div class="absolute right-0 top-0 p-3 opacity-10">
+                    <i data-lucide="alert-triangle" class="w-16 h-16 text-rose-500"></i>
+                </div>
+                <div class="space-y-3 relative z-10">
+                    <div class="flex justify-between items-center">
+                        <span class="bg-rose-50 text-rose-600 text-[9px] font-black uppercase px-2.5 py-1 rounded-sm tracking-wider border border-rose-100 flex items-center gap-1">
+                            <i data-lucide="alert-triangle" class="w-3 h-3"></i>
+                            Stockout Risk
+                        </span>
+                        <span class="text-[10px] font-bold text-slate-400">Confidence: 99.1%</span>
+                    </div>
+                    <h5 class="text-sm font-black text-slate-900 leading-snug">Inventory of Samsung Galaxy S25 is running low.</h5>
+                    <p class="text-xs text-slate-500 font-medium leading-relaxed">
+                        Velocity surged to <strong>4.5 units/day</strong>. Remaining 12 stock units will be completely depleted in <strong>2.6 days</strong>. Order pipeline has not triggered yet.
+                    </p>
+                </div>
+                <div class="pt-3 border-t border-slate-100 mt-4 flex justify-between items-center text-[10px] font-bold text-slate-400">
+                    <span>STATUS: 2.6 days coverage left</span>
+                    <button onclick="switchSubTab('demand_inventory')" class="text-blue-600 hover:underline uppercase tracking-wider text-[9px] font-extrabold bg-transparent border-none cursor-pointer flex items-center gap-0.5">
+                        Stock replenishment <i data-lucide="chevron-right" class="w-3 h-3"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Card 6: Cart Abandonment -->
+            <div class="bg-white border border-slate-200 p-5 rounded-sm shadow-sm hover:border-blue-600 transition-all flex flex-col justify-between relative overflow-hidden">
+                <div class="absolute right-0 top-0 p-3 opacity-10">
+                    <i data-lucide="clock" class="w-16 h-16 text-indigo-500"></i>
+                </div>
+                <div class="space-y-3 relative z-10">
+                    <div class="flex justify-between items-center">
+                        <span class="bg-indigo-50 text-indigo-600 text-[9px] font-black uppercase px-2.5 py-1 rounded-sm tracking-wider border border-indigo-100 flex items-center gap-1">
+                            <i data-lucide="clock" class="w-3 h-3"></i>
+                            Cart Behavior
+                        </span>
+                        <span class="text-[10px] font-bold text-slate-400">Confidence: 89.4%</span>
+                    </div>
+                    <h5 class="text-sm font-black text-slate-900 leading-snug">Cart abandonment is highest between 8 PM and 10 PM.</h5>
+                    <p class="text-xs text-slate-500 font-medium leading-relaxed">
+                        Data shows customers add items to cart and browse but bounce before paying. Recommendation: trigger a micro-coupon code push during this window.
+                      </p>
+                </div>
+                <div class="pt-3 border-t border-slate-100 mt-4 flex justify-between items-center text-[10px] font-bold text-slate-400">
+                    <span>BOUNCE RATE: 48% Peak</span>
+                    <button onclick="alert('Creating a 2-hour localized night voucher automation workflow...')" class="text-blue-600 hover:underline uppercase tracking-wider text-[9px] font-extrabold bg-transparent border-none cursor-pointer flex items-center gap-0.5">
+                        Schedule Push <i data-lucide="chevron-right" class="w-3 h-3"></i>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Trend Analysis list -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            
+            <div class="bg-white border border-slate-200 p-5 rounded-sm shadow-sm lg:col-span-2 space-y-4">
+                <div class="flex justify-between items-center border-b border-slate-100 pb-3">
+                    <h4 class="text-xs font-black uppercase tracking-wider text-slate-700 flex items-center gap-1.5">
+                        <i data-lucide="activity" class="w-4 h-4 text-blue-600"></i>
+                        <span>Real-Time Consumer Search Momentum & Trend Analysis</span>
+                    </h4>
+                    <span class="text-[9px] bg-blue-50 text-blue-700 px-2 py-0.5 rounded-sm font-bold uppercase">Keywords interest</span>
+                </div>
+
+                <div class="space-y-3">
+                    <div class="border-b border-slate-50 pb-3 flex items-center justify-between">
+                        <div class="flex items-center gap-3.5 min-w-0">
+                            <span class="w-6 h-6 rounded-full bg-slate-100 flex items-center justify-center text-xs font-black text-slate-500">#1</span>
+                            <div class="min-w-0">
+                                <p class="text-xs font-black text-slate-900 truncate">active noise cancelling headphones</p>
+                                <p class="text-[10px] text-slate-400 font-semibold">Audio Tech • Deploy PPC ad-budget allocation boost</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3 shrink-0">
+                            <span class="text-[10px] text-emerald-600 bg-emerald-50 px-1.5 py-0.5 rounded-xs font-black">+142% spike</span>
+                            <button onclick="alert('SEM Target set for keywords active noise cancelling headphones')" class="bg-white hover:bg-blue-600 hover:text-white text-blue-600 border border-blue-600 font-extrabold text-[9px] uppercase tracking-wider py-1 px-2.5 rounded-sm transition-all cursor-pointer">Capture</button>
+                        </div>
+                    </div>
+
+                    <div class="border-b border-slate-50 pb-3 flex items-center justify-between">
+                        <div class="flex items-center gap-3.5 min-w-0">
+                            <span class="w-6 h-6 rounded-full bg-slate-100 flex items-center justify-center text-xs font-black text-slate-500">#2</span>
+                            <div class="min-w-0">
+                                <p class="text-xs font-black text-slate-900 truncate">ultra slim mechanical keycaps</p>
+                                <p class="text-[10px] text-slate-400 font-semibold">Computer Acc • Recommend stock-up on customized brands</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3 shrink-0">
+                            <span class="text-[10px] text-emerald-600 bg-emerald-50 px-1.5 py-0.5 rounded-xs font-black">+88% YoY</span>
+                            <button onclick="alert('SEM Target set for keycaps')" class="bg-white hover:bg-blue-600 hover:text-white text-blue-600 border border-blue-600 font-extrabold text-[9px] uppercase tracking-wider py-1 px-2.5 rounded-sm transition-all cursor-pointer">Capture</button>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-3.5 min-w-0">
+                            <span class="w-6 h-6 rounded-full bg-slate-100 flex items-center justify-center text-xs font-black text-slate-500">#3</span>
+                            <div class="min-w-0">
+                                <p class="text-xs font-black text-slate-900 truncate">magnetic wireless power bank</p>
+                                <p class="text-[10px] text-slate-400 font-semibold">Mobile Acc • Bundle with smartphone catalog arrivals</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3 shrink-0">
+                            <span class="text-[10px] text-emerald-600 bg-emerald-50 px-1.5 py-0.5 rounded-xs font-black">+65% MoM</span>
+                            <button onclick="alert('SEM Target set for power bank')" class="bg-white hover:bg-blue-600 hover:text-white text-blue-600 border border-blue-600 font-extrabold text-[9px] uppercase tracking-wider py-1 px-2.5 rounded-sm transition-all cursor-pointer">Capture</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI Operations telemetry log -->
+            <div class="bg-white border border-slate-200 p-5 rounded-sm shadow-sm space-y-4 flex flex-col justify-between">
+                <div>
+                    <div class="flex justify-between items-center border-b border-slate-100 pb-3">
+                        <h4 class="text-xs font-black uppercase tracking-wider text-slate-700 flex items-center gap-1.5">
+                            <i data-lucide="brain" class="w-4 h-4 text-violet-500"></i>
+                            <span>AI Agent Operations Logs</span>
+                        </h4>
+                        <span class="text-[9px] bg-slate-100 text-slate-600 px-2 py-0.5 rounded-sm font-bold uppercase">Agent State</span>
+                    </div>
+                    <p class="text-[10px] text-slate-400 font-bold mt-2">
+                        Real-time telemetry of retail autonomous actions dispatched by Flask AI pipeline:
+                    </p>
+                </div>
+
+                <div class="space-y-3 flex-grow pt-3 text-[10px] font-mono font-bold text-slate-500">
+                    <div class="border-l-2 border-emerald-500 pl-2.5 space-y-0.5">
+                        <p class="text-slate-800">[11:10 UTC] PRICE_ENG_TRIGGERED</p>
+                        <p class="text-slate-400">Re-calibrated Macbook Air conversion parameters to 22% expected conversion lift.</p>
+                    </div>
+                    <div class="border-l-2 border-emerald-500 pl-2.5 space-y-0.5">
+                        <p class="text-slate-800">[10:45 UTC] CART_COHORT_COMPILED</p>
+                        <p class="text-slate-400">Associated Smartphone and Earbuds basket overlap rules. Computed affinity support index = 38%.</p>
+                    </div>
+                </div>
+
+                <button onclick="alert('Re-syncing with store telemetry logs...')" class="w-full mt-2 py-2 bg-slate-100 hover:bg-blue-600 hover:text-white text-slate-700 rounded-sm font-black text-xs uppercase tracking-wider transition-all border border-slate-200 cursor-pointer text-center">
+                    🔄 Refresh Neural Pipeline
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- SUBTAB 2: SALES & GROWTH PROJECTIONS -->
+    <div id="panel-sales_growth" class="subtab-panel space-y-6 hidden">
+        
+        <!-- Interactive Controls Card -->
+        <div class="bg-white border border-slate-200 p-5 rounded-sm shadow-sm">
+            <h4 class="text-xs font-black text-slate-900 uppercase tracking-wider border-b border-slate-100 pb-2.5 mb-4 flex items-center gap-1.5">
+                <i data-lucide="settings" class="w-4 h-4 text-blue-600"></i>
+                <span>Dynamic Interactive Future Sales Prediction Sandbox</span>
+            </h4>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs font-bold text-slate-700">
+                <!-- Control 1: Multiplier -->
+                <div class="space-y-2">
+                    <div class="flex justify-between items-center">
+                        <label>PPC Marketing Budget Multiplier</label>
+                        <span id="label-marketingMultiplier" class="text-blue-600 font-black bg-blue-50 px-2 py-0.5 rounded-sm">1.2x budget</span>
+                    </div>
+                    <input type="range" id="input-marketingMultiplier" min="0.8" max="2.5" step="0.1" value="1.2" oninput="runSimulation()" class="w-full accent-blue-600 cursor-pointer">
+                    <p class="text-[10px] text-slate-400 font-semibold">Simulate aggressive Customer Acquisition via search ads.</p>
+                </div>
+
+                <!-- Control 2: Pricing discount depth -->
+                <div class="space-y-2">
+                    <div class="flex justify-between items-center">
+                        <label>Avg Discount Calibration</label>
+                        <span id="label-pricingDiscount" class="text-blue-600 font-black bg-blue-50 px-2 py-0.5 rounded-sm">10% Off</span>
+                    </div>
+                    <input type="range" id="input-pricingDiscount" min="0" max="30" step="5" value="10" oninput="runSimulation()" class="w-full accent-blue-600 cursor-pointer">
+                    <p class="text-[10px] text-slate-400 font-semibold">Simulate elasticity impacts of aggregate product pricing cuts.</p>
+                </div>
+
+                <!-- Control 3: Seasonalities -->
+                <div class="space-y-2.5">
+                    <label>Environmental Seasonality Multipliers</label>
+                    <div class="grid grid-cols-2 gap-2">
+                        <div id="btn-seasonalSurge" onclick="toggleSeasonality('seasonalSurge')" class="p-2.5 rounded-sm border text-[11px] flex items-center justify-center gap-1.5 cursor-pointer transition-all bg-slate-50 border-slate-200 text-slate-500">
+                            <div class="w-2.5 h-2.5 rounded-full bg-slate-300"></div>
+                            <span>Monsoon Season</span>
+                        </div>
+                        <div id="btn-festiveSurge" onclick="toggleSeasonality('festiveSurge')" class="p-2.5 rounded-sm border text-[11px] flex items-center justify-center gap-1.5 cursor-pointer transition-all bg-slate-50 border-slate-200 text-slate-500">
+                            <div class="w-2.5 h-2.5 rounded-full bg-slate-300"></div>
+                            <span>Festive Surge</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Predictive chart representation -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            
+            <div class="bg-white border border-slate-200 p-5 rounded-sm shadow-sm lg:col-span-2 space-y-4">
+                <div class="flex justify-between items-center pb-2.5 border-b border-slate-100">
+                    <div>
+                        <h5 class="text-xs font-black uppercase tracking-wider text-slate-800">Dynamic 90-Day Predictive Sales Forecast Curve</h5>
+                        <p class="text-[10px] text-slate-400 font-bold">Past Actuals matched with interactive confidence intervals of AI future sales predictions.</p>
+                    </div>
+                    <span class="text-[10px] bg-indigo-50 text-indigo-600 border border-indigo-100 px-2 py-0.5 rounded-sm font-black uppercase">Live Simulation</span>
+                </div>
+
+                <div class="relative h-72">
+                    <canvas id="salesForecastChart"></canvas>
+                </div>
+            </div>
+
+            <div class="bg-white border border-slate-200 p-5 rounded-sm shadow-sm space-y-4 flex flex-col justify-between">
+                <div>
+                    <div class="flex justify-between items-center border-b border-slate-100 pb-2.5">
+                        <h5 class="text-xs font-black uppercase tracking-wider text-slate-800">Business Growth KPI Projections</h5>
+                        <span class="text-[9px] bg-emerald-50 text-emerald-600 border border-emerald-100 px-1.5 py-0.2 rounded-xs font-bold uppercase">CAGR 18.2%</span>
+                    </div>
+                    <p class="text-[10px] text-slate-400 font-bold mt-2">
+                        Forward-looking metrics synthesized for next quarter operational review:
+                    </p>
+                </div>
+
+                <div class="space-y-3">
+                    <div class="flex justify-between items-center text-xs font-bold">
+                        <span class="text-slate-500">Predicted Gross Margin</span>
+                        <span id="metric-grossMargin" class="text-slate-900 font-black">₹24,32,000</span>
+                    </div>
+                    <div class="flex justify-between items-center text-xs font-bold">
+                        <span class="text-slate-500">Customer Lifetime Value (LTV)</span>
+                        <span id="metric-ltv" class="text-emerald-600 font-black">₹57,840</span>
+                    </div>
+                    <div class="flex justify-between items-center text-xs font-bold">
+                        <span class="text-slate-500">Acquisition Efficiency Index</span>
+                        <span id="metric-roi" class="text-slate-900 font-black">5.8x</span>
+                    </div>
+                    <div class="flex justify-between items-center text-xs font-bold">
+                        <span class="text-slate-500">Avg Basket size (AOV)</span>
+                        <span id="metric-aov" class="text-slate-900 font-black">₹8,027</span>
+                    </div>
+                    <div class="flex justify-between items-center text-xs font-bold">
+                        <span class="text-slate-500">Forecast Precision Rating</span>
+                        <span class="text-blue-600 font-black">94.8% Accurate</span>
+                    </div>
+                </div>
+
+                <div class="bg-slate-50 p-3 rounded-sm border border-slate-100 text-[10px] text-slate-500 font-semibold leading-relaxed">
+                    💡 <strong>Growth Prediction Insight:</strong> Modifying parameters live updates the Flask model projection endpoints instantly. Ready for SQLite record updates.
+                </div>
+
+                <button onclick="saveSimulationTargets()" class="w-full mt-1 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-sm font-black text-xs uppercase tracking-wider transition-all border-none cursor-pointer text-center">
+                    🚀 Deploy Marketing Budget Targets
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- SUBTAB 3: DEMAND & STOCK FORECAST -->
+    <div id="panel-demand_inventory" class="subtab-panel space-y-6 hidden">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            
+            <div class="bg-white border border-slate-200 p-5 rounded-sm shadow-sm lg:col-span-2 space-y-4">
+                <div class="flex justify-between items-center border-b border-slate-100 pb-3">
+                    <div>
+                        <h4 class="text-xs font-black uppercase tracking-wider text-slate-700">Estimated Category Demand Forecast Metrics</h4>
+                        <p class="text-[10px] text-slate-400 font-bold">Relative demand indices computed from current shopping carts and seasonal search velocity indicators.</p>
+                    </div>
+                    <span class="text-[9px] bg-indigo-50 text-indigo-700 px-2 py-0.5 rounded-sm font-bold uppercase">Index parameters</span>
+                </div>
+
+                <div class="space-y-4">
+                    <div>
+                        <div class="flex justify-between text-xs font-bold text-slate-700 mb-1">
+                            <span>Laptops & Notebooks</span>
+                            <span class="text-blue-600">92 Index (Critical Surge)</span>
+                        </div>
+                        <div class="w-full bg-slate-100 h-2.5 rounded-full overflow-hidden">
+                            <div class="h-full bg-gradient-to-r from-blue-500 to-indigo-600 rounded-full" style="width: 92%"></div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between text-xs font-bold text-slate-700 mb-1">
+                            <span>Smartphones & Mobiles</span>
+                            <span class="text-emerald-600">85 Index (High Stability)</span>
+                        </div>
+                        <div class="w-full bg-slate-100 h-2.5 rounded-full overflow-hidden">
+                            <div class="h-full bg-gradient-to-r from-emerald-500 to-teal-600 rounded-full" style="width: 85%"></div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between text-xs font-bold text-slate-700 mb-1">
+                            <span>Audio Wearables & Earbuds</span>
+                            <span class="text-amber-500">71 Index (Seasonal Volatility)</span>
+                        </div>
+                        <div class="w-full bg-slate-100 h-2.5 rounded-full overflow-hidden">
+                            <div class="h-full bg-gradient-to-r from-amber-500 to-orange-600 rounded-full" style="width: 71%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Inventory Depletion warning widget -->
+            <div class="bg-white border border-slate-200 p-5 rounded-sm shadow-sm space-y-4">
+                <h4 class="text-xs font-black uppercase tracking-wider text-slate-700 border-b border-slate-100 pb-3 flex items-center gap-1.5">
+                    <i data-lucide="alert-triangle" class="w-4 h-4 text-rose-500"></i>
+                    <span>Depletion Warning Vectors</span>
+                </h4>
+
+                <div class="space-y-3 text-xs font-bold">
+                    <div class="p-3 bg-rose-50/50 border border-rose-100 rounded-sm space-y-1">
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-900">Samsung Galaxy S25</span>
+                            <span class="text-rose-600">12 units left</span>
+                        </div>
+                        <p class="text-[10px] text-slate-500 font-semibold leading-relaxed">Depletion forecasted in 2.6 days. Velocity parameters at 4.5 items/day.</p>
+                    </div>
+
+                    <div class="p-3 bg-amber-50/50 border border-amber-100 rounded-sm space-y-1">
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-900">Sony WH-1000XM5</span>
+                            <span class="text-amber-600">8 units left</span>
+                        </div>
+                        <p class="text-[10px] text-slate-500 font-semibold leading-relaxed">Depletion forecasted in 3.8 days. Velocity parameters at 2.1 items/day.</p>
+                    </div>
+                </div>
+
+                <button onclick="alert('Sending bulk purchase re-order parameters to wholesale logistics pipelines!')" class="w-full py-2 bg-slate-900 hover:bg-black text-white rounded-sm font-black text-xs uppercase tracking-wider transition-all cursor-pointer">
+                    📦 Force Bulk Re-Order Dispatch
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- SUBTAB 4: SMART RECOMMENDATION ENGINE -->
+    <div id="panel-recommendation_engine" class="subtab-panel space-y-6 hidden">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            
+            <div class="bg-white border border-slate-200 p-5 rounded-sm shadow-sm lg:col-span-2 space-y-4">
+                <div class="flex justify-between items-center border-b border-slate-100 pb-3">
+                    <h4 class="text-xs font-black uppercase tracking-wider text-slate-700 flex items-center gap-1.5">
+                        <i data-lucide="sparkles" class="w-4 h-4 text-violet-600"></i>
+                        <span>AI Cross-Sell Association Parameters</span>
+                    </h4>
+                    <span class="text-[9px] bg-violet-50 text-violet-700 px-2 py-0.5 rounded-sm font-bold uppercase">Apriori Model rules</span>
+                </div>
+
+                <div class="space-y-3">
+                    <div class="border border-slate-100 p-3.5 rounded-sm flex items-center justify-between">
+                        <div>
+                            <p class="text-xs font-black text-slate-900">Smartphone ➔ Wireless Earbuds</p>
+                            <p class="text-[10px] text-slate-400 font-semibold">Support: 38% • Confidence: 87.1% • Lift Index: 2.4x</p>
+                        </div>
+                        <button onclick="alert('Dynamic rule active in checkout popup!')" class="bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 font-black text-[10px] uppercase tracking-wider py-1.5 px-3 rounded-sm transition-all cursor-pointer">
+                            Active ✓
+                        </button>
+                    </div>
+
+                    <div class="border border-slate-100 p-3.5 rounded-sm flex items-center justify-between">
+                        <div>
+                            <p class="text-xs font-black text-slate-900">MacBook Air M2 ➔ USB-C Dock Hub</p>
+                            <p class="text-[10px] text-slate-400 font-semibold">Support: 29% • Confidence: 72.5% • Lift Index: 1.9x</p>
+                        </div>
+                        <button onclick="alert('Rule deployed to store catalog page!')" class="bg-blue-600 hover:bg-blue-700 text-white font-black text-[10px] uppercase tracking-wider py-1.5 px-3 rounded-sm transition-all cursor-pointer">
+                            Deploy Rule
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Custom association bundle sandbox -->
+            <div class="bg-white border border-slate-200 p-5 rounded-sm shadow-sm space-y-4">
+                <h4 class="text-xs font-black uppercase tracking-wider text-slate-700 border-b border-slate-100 pb-3 flex items-center gap-1.5">
+                    <i data-lucide="package" class="w-4 h-4 text-blue-600"></i>
+                    <span>Bundle Association Builder</span>
+                </h4>
+
+                <div class="space-y-3 text-xs font-bold text-slate-700">
+                    <div class="space-y-1">
+                        <label>Anchor Product Selection</label>
+                        <select id="anchor-product" class="w-full bg-slate-50 border border-slate-200 rounded-sm py-2 px-3 focus:outline-none">
+                            <option value="S25">Samsung Galaxy S25</option>
+                            <option value="Mac">MacBook Air M2</option>
+                            <option value="Sony">Sony WH-1000XM5</option>
+                        </select>
+                    </div>
+
+                    <div class="space-y-1">
+                        <label>Affinity Cross-Sell Product</label>
+                        <select id="affinity-product" class="w-full bg-slate-50 border border-slate-200 rounded-sm py-2 px-3 focus:outline-none">
+                            <option value="Earbuds">Wireless ANC Earbuds</option>
+                            <option value="Hub">10-in-1 Premium Docking Hub</option>
+                            <option value="Sleeve">Leather Protective Sleeve Case</option>
+                        </select>
+                    </div>
+
+                    <div class="space-y-1">
+                        <label>Targeted Bundle Discount %</label>
+                        <select id="bundle-discount" class="w-full bg-slate-50 border border-slate-200 rounded-sm py-2 px-3 focus:outline-none">
+                            <option value="10">10% Combined Discount</option>
+                            <option value="15">15% Combined Discount</option>
+                            <option value="20">20% Combined Discount</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button onclick="alert('Dynamic bundle generated and deployed across catalog pages!')" class="w-full py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-sm font-black text-xs uppercase tracking-wider transition-all border-none cursor-pointer">
+                    ⚡ Generate Active Bundle
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+{% endblock %}
+
+{% block extra_head %}
+<!-- Chart.js for beautiful Area charts -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+{% endblock %}
+
+{% block extra_js %}
+<!-- Modular Dashboard Script -->
+<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+{% endblock %}

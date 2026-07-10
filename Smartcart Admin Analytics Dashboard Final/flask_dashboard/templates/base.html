@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full bg-slate-50">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}SmartCart AI Neural Operations{% endblock %}</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        smartcart: {
+                            blue: '#2874F0',
+                            dark: '#1e293b',
+                            hover: '#1259c3',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom Modular CSS stylesheet -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+    {% block extra_head %}{% endblock %}
+</head>
+<body class="flex flex-col h-full font-sans text-slate-800 antialiased">
+
+    <!-- Premium Administrative Navbar -->
+    <header class="sticky top-0 z-40 bg-white border-b border-slate-200 shadow-xs">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                
+                <!-- Logo brand section -->
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-sm bg-gradient-to-tr from-blue-600 to-indigo-600 flex items-center justify-center text-white shadow-md">
+                        <i data-lucide="brain" class="w-5 h-5 text-white animate-pulse"></i>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-1.5">
+                            <span class="text-sm font-black text-slate-900 tracking-tight uppercase">SmartCart</span>
+                            <span class="bg-blue-100 text-blue-700 text-[9px] font-black uppercase px-1.5 py-0.5 rounded-sm">ADMIN</span>
+                        </div>
+                        <p class="text-[10px] text-slate-400 font-bold -mt-0.5">Neural Operations & Analytics Hub</p>
+                    </div>
+                </div>
+
+                <!-- Horizontal tab selections (Admin hub contexts) -->
+                <nav class="hidden md:flex items-center space-x-6 text-xs font-bold text-slate-500">
+                    <a href="#" class="hover:text-slate-900 transition-colors flex items-center gap-1.5 py-5 border-b-2 border-transparent">
+                        <i data-lucide="bar-chart-3" class="w-4 h-4 text-slate-400"></i>
+                        Overview
+                    </a>
+                    <a href="#" class="hover:text-slate-900 transition-colors flex items-center gap-1.5 py-5 border-b-2 border-transparent">
+                        <i data-lucide="line-chart" class="w-4 h-4 text-slate-400"></i>
+                        Sales Logs
+                    </a>
+                    <a href="#" class="text-blue-600 transition-colors flex items-center gap-1.5 py-5 border-b-2 border-blue-600">
+                        <i data-lucide="sparkles" class="w-4 h-4 text-blue-500"></i>
+                        AI Analytics
+                    </a>
+                    <a href="#" class="hover:text-slate-900 transition-colors flex items-center gap-1.5 py-5 border-b-2 border-transparent">
+                        <i data-lucide="package" class="w-4 h-4 text-slate-400"></i>
+                        Catalog
+                    </a>
+                </nav>
+
+                <!-- Right Utility indicators -->
+                <div class="flex items-center gap-3">
+                    <div class="hidden sm:flex items-center gap-2 px-3 py-1.5 bg-emerald-50 border border-emerald-100 rounded-sm">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
+                        <span class="text-[10px] text-emerald-700 font-black uppercase tracking-wider">Live Syncing</span>
+                    </div>
+                    <div class="w-8 h-8 rounded-full bg-slate-200 border border-slate-300 flex items-center justify-center text-xs font-black text-slate-700 uppercase">
+                        AD
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="flex-grow">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            {% block content %}{% endblock %}
+        </div>
+    </main>
+
+    <!-- Professional Footer -->
+    <footer class="bg-white border-t border-slate-200 py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400 font-bold">
+            <p>© 2026 SmartCart Logistics and Retail Operations. Confidential Admin Access.</p>
+            <div class="flex gap-4">
+                <a href="#" class="hover:text-slate-600">Security Audit Logs</a>
+                <span class="text-slate-200">•</span>
+                <a href="#" class="hover:text-slate-600">SQLite connection parameters</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Initialize Lucide icons on page load -->
+    <script>
+        lucide.createIcons();
+    </script>
+    {% block extra_js %}{% endblock %}
+</body>
+</html>

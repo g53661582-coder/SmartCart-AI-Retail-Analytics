@@ -1,0 +1,845 @@
+[
+  {
+    "id": "OD-1782904332926-5624",
+    "userId": "usr-customer",
+    "items": [
+      {
+        "productId": "sho-4",
+        "brand": "Red Tape",
+        "name": "Red Tape Men's Leather Formal Derby Shoes",
+        "productName": "Red Tape Men's Leather Formal Derby Shoes",
+        "image": "https://images.unsplash.com/photo-1533867617858-e7b97e060509?w=600&auto=format&fit=crop&q=80",
+        "productImage": "https://images.unsplash.com/photo-1533867617858-e7b97e060509?w=600&auto=format&fit=crop&q=80",
+        "price": 1899,
+        "quantity": 1,
+        "sellerName": "Red Tape Outlet Store"
+      },
+      {
+        "productId": "mob-3",
+        "brand": "OnePlus",
+        "name": "OnePlus 12 (Flowy Emerald, 16GB RAM, 512GB)",
+        "productName": "OnePlus 12 (Flowy Emerald, 16GB RAM, 512GB)",
+        "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600&auto=format&fit=crop&q=80",
+        "productImage": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600&auto=format&fit=crop&q=80",
+        "price": 64999,
+        "quantity": 1,
+        "sellerName": "OnePlus Official Store"
+      }
+    ],
+    "shippingAddress": {
+      "id": "addr-1",
+      "name": "John Doe",
+      "phone": "+91 9876543210",
+      "street": "123, Prestige Towers, MG Road",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "zipCode": "560001",
+      "type": "Home",
+      "isDefault": true
+    },
+    "paymentMethod": "cod",
+    "paymentId": "PAY-1782904332922",
+    "subtotal": 66898,
+    "couponApplied": {
+      "code": "SMART500",
+      "discount": 500
+    },
+    "gst": 11952,
+    "deliveryCharges": 0,
+    "total": 78350,
+    "status": "Ordered",
+    "createdAt": "2026-07-01T11:12:12.926Z",
+    "trackingHistory": [
+      {
+        "status": "Ordered",
+        "timestamp": "2026-07-01T11:12:12.926Z",
+        "description": "Your order has been placed successfully and is awaiting packaging."
+      }
+    ]
+  },
+  {
+    "id": "OD-1782905957984-1997",
+    "userId": "usr-customer",
+    "items": [
+      {
+        "productId": "mob-5",
+        "brand": "Xiaomi",
+        "name": "Redmi Note 13 Pro+ 5G (8GB, 256GB)",
+        "productName": "Redmi Note 13 Pro+ 5G (8GB, 256GB)",
+        "image": "https://images.unsplash.com/photo-1523206489230-c012c64b2b48?w=600&auto=format&fit=crop&q=80",
+        "productImage": "https://images.unsplash.com/photo-1523206489230-c012c64b2b48?w=600&auto=format&fit=crop&q=80",
+        "price": 29999,
+        "quantity": 1,
+        "sellerName": "RetailNet Store"
+      }
+    ],
+    "shippingAddress": {
+      "id": "addr-1",
+      "name": "John Doe",
+      "phone": "+91 9876543210",
+      "street": "123, Prestige Towers, MG Road",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "zipCode": "560001",
+      "type": "Home",
+      "isDefault": true
+    },
+    "paymentMethod": "cod",
+    "paymentId": "PAY-1782905957960",
+    "subtotal": 29999,
+    "couponApplied": {
+      "code": "SMART500",
+      "discount": 500
+    },
+    "gst": 5310,
+    "deliveryCharges": 0,
+    "total": 34809,
+    "status": "Ordered",
+    "createdAt": "2026-07-01T11:39:17.984Z",
+    "trackingHistory": [
+      {
+        "status": "Ordered",
+        "timestamp": "2026-07-01T11:39:17.984Z",
+        "description": "Your order has been placed successfully and is awaiting packaging."
+      }
+    ]
+  },
+  {
+    "id": "OD-1782906296870-9198",
+    "userId": "usr-customer",
+    "items": [
+      {
+        "productId": "mob-1",
+        "brand": "Apple",
+        "name": "iPhone 15 Pro Max (256 GB)",
+        "productName": "iPhone 15 Pro Max (256 GB)",
+        "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=600&auto=format&fit=crop&q=80",
+        "productImage": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=600&auto=format&fit=crop&q=80",
+        "price": 148900,
+        "quantity": 1,
+        "sellerName": "Appario Retail Pvt Ltd"
+      }
+    ],
+    "shippingAddress": {
+      "id": "addr-1",
+      "name": "John Doe",
+      "phone": "+91 9876543210",
+      "street": "123, Prestige Towers, MG Road",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "zipCode": "560001",
+      "type": "Home",
+      "isDefault": true
+    },
+    "paymentMethod": "cod",
+    "paymentId": "PAY-1782906296848",
+    "subtotal": 148900,
+    "gst": 26802,
+    "deliveryCharges": 0,
+    "total": 175702,
+    "status": "Ordered",
+    "createdAt": "2026-07-01T11:44:56.870Z",
+    "trackingHistory": [
+      {
+        "status": "Ordered",
+        "timestamp": "2026-07-01T11:44:56.870Z",
+        "description": "Your order has been placed successfully and is awaiting packaging."
+      }
+    ]
+  },
+  {
+    "id": "OD-1782906798485-6174",
+    "userId": "usr-customer",
+    "items": [
+      {
+        "productId": "mob-2",
+        "brand": "Samsung",
+        "name": "Galaxy S24 Ultra 5G (512 GB)",
+        "productName": "Galaxy S24 Ultra 5G (512 GB)",
+        "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=600&auto=format&fit=crop&q=80",
+        "productImage": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=600&auto=format&fit=crop&q=80",
+        "price": 129999,
+        "quantity": 1,
+        "sellerName": "Darshita Electronics"
+      }
+    ],
+    "shippingAddress": {
+      "id": "addr-1",
+      "name": "John Doe",
+      "phone": "+91 9876543210",
+      "street": "123, Prestige Towers, MG Road",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "zipCode": "560001",
+      "type": "Home",
+      "isDefault": true
+    },
+    "paymentMethod": "cod",
+    "paymentId": "PAY-1782906798462",
+    "subtotal": 129999,
+    "gst": 23400,
+    "deliveryCharges": 0,
+    "total": 153399,
+    "status": "Ordered",
+    "createdAt": "2026-07-01T11:53:18.485Z",
+    "trackingHistory": [
+      {
+        "status": "Ordered",
+        "timestamp": "2026-07-01T11:53:18.485Z",
+        "description": "Your order has been placed successfully and is awaiting packaging."
+      }
+    ]
+  },
+  {
+    "id": "OD-1782906838202-3037",
+    "userId": "usr-customer",
+    "items": [
+      {
+        "productId": "mob-1",
+        "brand": "Apple",
+        "name": "iPhone 15 Pro Max (256 GB)",
+        "productName": "iPhone 15 Pro Max (256 GB)",
+        "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=600&auto=format&fit=crop&q=80",
+        "productImage": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=600&auto=format&fit=crop&q=80",
+        "price": 148900,
+        "quantity": 1,
+        "sellerName": "Appario Retail Pvt Ltd"
+      }
+    ],
+    "shippingAddress": {
+      "id": "addr-1",
+      "name": "John Doe",
+      "phone": "+91 9876543210",
+      "street": "123, Prestige Towers, MG Road",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "zipCode": "560001",
+      "type": "Home",
+      "isDefault": true
+    },
+    "paymentMethod": "cod",
+    "paymentId": "PAY-1782906838198",
+    "subtotal": 148900,
+    "gst": 26802,
+    "deliveryCharges": 0,
+    "total": 175702,
+    "status": "Ordered",
+    "createdAt": "2026-07-01T11:53:58.202Z",
+    "trackingHistory": [
+      {
+        "status": "Ordered",
+        "timestamp": "2026-07-01T11:53:58.202Z",
+        "description": "Your order has been placed successfully and is awaiting packaging."
+      }
+    ]
+  },
+  {
+    "id": "OD-1782907970899-9082",
+    "userId": "usr-customer",
+    "items": [
+      {
+        "productId": "watch-3",
+        "brand": "Noise",
+        "name": "Noise ColorFit Pulse 3 Smart Watch",
+        "productName": "Noise ColorFit Pulse 3 Smart Watch",
+        "image": "https://m.media-amazon.com/images/I/61a0UUTEwaL._AC_.jpg",
+        "productImage": "https://images.unsplash.com/photo-1517502884422-41eaaced0168?w=600&auto=format&fit=crop&q=80",
+        "price": 1599,
+        "quantity": 1,
+        "sellerName": "Noise Retail Store"
+      }
+    ],
+    "shippingAddress": {
+      "id": "addr-1",
+      "name": "John Doe",
+      "phone": "+91 9876543210",
+      "street": "123, Prestige Towers, MG Road",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "zipCode": "560001",
+      "type": "Home",
+      "isDefault": true
+    },
+    "paymentMethod": "cod",
+    "paymentId": "PAY-1782907970876",
+    "subtotal": 1599,
+    "gst": 288,
+    "deliveryCharges": 0,
+    "total": 1887,
+    "status": "Ordered",
+    "createdAt": "2026-07-01T12:12:50.899Z",
+    "trackingHistory": [
+      {
+        "status": "Ordered",
+        "timestamp": "2026-07-01T12:12:50.899Z",
+        "description": "Your order has been placed successfully and is awaiting packaging."
+      }
+    ]
+  },
+  {
+    "id": "OD-1782908429083-5802",
+    "userId": "usr-customer",
+    "items": [
+      {
+        "productId": "mob-4",
+        "brand": "Google",
+        "name": "Pixel 8 Pro (Bay, 128 GB)",
+        "productName": "Pixel 8 Pro (Bay, 128 GB)",
+        "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&auto=format&fit=crop&q=80",
+        "productImage": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&auto=format&fit=crop&q=80",
+        "price": 93999,
+        "quantity": 1,
+        "sellerName": "Flashtech Retail"
+      }
+    ],
+    "shippingAddress": {
+      "id": "addr-1",
+      "name": "John Doe",
+      "phone": "+91 9876543210",
+      "street": "123, Prestige Towers, MG Road",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "zipCode": "560001",
+      "type": "Home",
+      "isDefault": true
+    },
+    "paymentMethod": "cod",
+    "paymentId": "PAY-1782908429059",
+    "subtotal": 93999,
+    "gst": 16920,
+    "deliveryCharges": 0,
+    "total": 110919,
+    "status": "Ordered",
+    "createdAt": "2026-07-01T12:20:29.083Z",
+    "trackingHistory": [
+      {
+        "status": "Ordered",
+        "timestamp": "2026-07-01T12:20:29.083Z",
+        "description": "Your order has been placed successfully and is awaiting packaging."
+      }
+    ]
+  },
+  {
+    "id": "OD-1782909144913-3844",
+    "userId": "usr-customer",
+    "items": [
+      {
+        "productId": "head-2",
+        "brand": "boAt",
+        "name": "boAt Rockerz 450 Bluetooth On-Ear Headphones",
+        "productName": "boAt Rockerz 450 Bluetooth On-Ear Headphones",
+        "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=600&auto=format&fit=crop&q=80",
+        "productImage": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=600&auto=format&fit=crop&q=80",
+        "price": 1499,
+        "quantity": 1,
+        "sellerName": "boAt Lifestyle Store"
+      }
+    ],
+    "shippingAddress": {
+      "id": "addr-1",
+      "name": "John Doe",
+      "phone": "+91 9876543210",
+      "street": "123, Prestige Towers, MG Road",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "zipCode": "560001",
+      "type": "Home",
+      "isDefault": true
+    },
+    "paymentMethod": "cod",
+    "paymentId": "PAY-1782909144892",
+    "subtotal": 1499,
+    "gst": 270,
+    "deliveryCharges": 0,
+    "total": 1769,
+    "status": "Ordered",
+    "createdAt": "2026-07-01T12:32:24.913Z",
+    "trackingHistory": [
+      {
+        "status": "Ordered",
+        "timestamp": "2026-07-01T12:32:24.913Z",
+        "description": "Your order has been placed successfully and is awaiting packaging."
+      }
+    ]
+  },
+  {
+    "id": "OD-1782909191566-4528",
+    "userId": "usr-customer",
+    "items": [
+      {
+        "productId": "mob-1",
+        "brand": "Apple",
+        "name": "iPhone 15 Pro Max (256 GB)",
+        "productName": "iPhone 15 Pro Max (256 GB)",
+        "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=600&auto=format&fit=crop&q=80",
+        "productImage": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=600&auto=format&fit=crop&q=80",
+        "price": 148900,
+        "quantity": 1,
+        "sellerName": "Appario Retail Pvt Ltd"
+      }
+    ],
+    "shippingAddress": {
+      "id": "addr-1",
+      "name": "John Doe",
+      "phone": "+91 9876543210",
+      "street": "123, Prestige Towers, MG Road",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "zipCode": "560001",
+      "type": "Home",
+      "isDefault": true
+    },
+    "paymentMethod": "cod",
+    "paymentId": "PAY-1782909191562",
+    "subtotal": 148900,
+    "gst": 26802,
+    "deliveryCharges": 0,
+    "total": 175702,
+    "status": "Ordered",
+    "createdAt": "2026-07-01T12:33:11.566Z",
+    "trackingHistory": [
+      {
+        "status": "Ordered",
+        "timestamp": "2026-07-01T12:33:11.566Z",
+        "description": "Your order has been placed successfully and is awaiting packaging."
+      }
+    ]
+  },
+  {
+    "id": "OD-1782911070442-3885",
+    "userId": "usr-customer",
+    "items": [
+      {
+        "productId": "mob-1",
+        "brand": "Apple",
+        "name": "iPhone 15 Pro Max (256 GB)",
+        "productName": "iPhone 15 Pro Max (256 GB)",
+        "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=600&auto=format&fit=crop&q=80",
+        "productImage": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=600&auto=format&fit=crop&q=80",
+        "price": 148900,
+        "quantity": 1,
+        "sellerName": "Appario Retail Pvt Ltd"
+      }
+    ],
+    "shippingAddress": {
+      "id": "addr-1",
+      "name": "John Doe",
+      "phone": "+91 9876543210",
+      "street": "123, Prestige Towers, MG Road",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "zipCode": "560001",
+      "type": "Home",
+      "isDefault": true
+    },
+    "paymentMethod": "cod",
+    "paymentId": "PAY-1782911070082",
+    "subtotal": 148900,
+    "gst": 26802,
+    "deliveryCharges": 0,
+    "total": 175702,
+    "status": "Ordered",
+    "createdAt": "2026-07-01T13:04:30.442Z",
+    "trackingHistory": [
+      {
+        "status": "Ordered",
+        "timestamp": "2026-07-01T13:04:30.442Z",
+        "description": "Your order has been placed successfully and is awaiting packaging."
+      }
+    ]
+  },
+  {
+    "id": "OD-1782911097870-2938",
+    "userId": "usr-customer",
+    "items": [
+      {
+        "productId": "sho-4",
+        "brand": "Red Tape",
+        "name": "Red Tape Men's Leather Formal Derby Shoes",
+        "productName": "Red Tape Men's Leather Formal Derby Shoes",
+        "image": "https://images.unsplash.com/photo-1533867617858-e7b97e060509?w=600&auto=format&fit=crop&q=80",
+        "productImage": "https://images.unsplash.com/photo-1533867617858-e7b97e060509?w=600&auto=format&fit=crop&q=80",
+        "price": 1899,
+        "quantity": 1,
+        "sellerName": "Red Tape Outlet Store"
+      }
+    ],
+    "shippingAddress": {
+      "id": "addr-1",
+      "name": "John Doe",
+      "phone": "+91 9876543210",
+      "street": "123, Prestige Towers, MG Road",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "zipCode": "560001",
+      "type": "Home",
+      "isDefault": true
+    },
+    "paymentMethod": "cod",
+    "paymentId": "PAY-1782911097866",
+    "subtotal": 1899,
+    "gst": 342,
+    "deliveryCharges": 0,
+    "total": 2241,
+    "status": "Ordered",
+    "createdAt": "2026-07-01T13:04:57.870Z",
+    "trackingHistory": [
+      {
+        "status": "Ordered",
+        "timestamp": "2026-07-01T13:04:57.870Z",
+        "description": "Your order has been placed successfully and is awaiting packaging."
+      }
+    ]
+  },
+  {
+    "id": "OD-1782912358756-2549",
+    "userId": "usr-customer",
+    "items": [
+      {
+        "productId": "mob-6",
+        "brand": "Apple",
+        "name": "iPhone 13 (Blue, 128 GB)",
+        "productName": "iPhone 13 (Blue, 128 GB)",
+        "image": "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?w=600&auto=format&fit=crop&q=80",
+        "productImage": "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?w=600&auto=format&fit=crop&q=80",
+        "price": 48999,
+        "quantity": 1,
+        "sellerName": "Appario Retail Pvt Ltd"
+      }
+    ],
+    "shippingAddress": {
+      "id": "addr-1",
+      "name": "John Doe",
+      "phone": "+91 9876543210",
+      "street": "123, Prestige Towers, MG Road",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "zipCode": "560001",
+      "type": "Home",
+      "isDefault": true
+    },
+    "paymentMethod": "cod",
+    "paymentId": "PAY-1782912358751",
+    "subtotal": 48999,
+    "couponApplied": {
+      "code": "SMART500",
+      "discount": 500
+    },
+    "gst": 8730,
+    "deliveryCharges": 0,
+    "total": 57229,
+    "status": "Ordered",
+    "createdAt": "2026-07-01T13:25:58.756Z",
+    "trackingHistory": [
+      {
+        "status": "Ordered",
+        "timestamp": "2026-07-01T13:25:58.756Z",
+        "description": "Your order has been placed successfully and is awaiting packaging."
+      }
+    ]
+  },
+  {
+    "id": "OD-1783101438815-8218",
+    "userId": "usr-customer",
+    "items": [
+      {
+        "productId": "wom-5",
+        "brand": "VERO MODA",
+        "name": "Vero Moda Women High Rise Jeans",
+        "productName": "Vero Moda Women High Rise Jeans",
+        "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=600&auto=format&fit=crop&q=80",
+        "productImage": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=600&auto=format&fit=crop&q=80",
+        "price": 1999,
+        "quantity": 1,
+        "sellerName": "Vero Moda Lifestyle"
+      },
+      {
+        "productId": "men-2",
+        "brand": "Levi's",
+        "name": "Levi's Men 511 Slim Fit Heavy Jeans",
+        "productName": "Levi's Men 511 Slim Fit Heavy Jeans",
+        "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=600&auto=format&fit=crop&q=80",
+        "productImage": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=600&auto=format&fit=crop&q=80",
+        "price": 2499,
+        "quantity": 1,
+        "sellerName": "Levi's India Retail"
+      }
+    ],
+    "shippingAddress": {
+      "id": "addr-1",
+      "name": "John Doe",
+      "phone": "+91 9876543210",
+      "street": "123, Prestige Towers, MG Road",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "zipCode": "560001",
+      "type": "Home",
+      "isDefault": true
+    },
+    "paymentMethod": "cod",
+    "paymentId": "PAY-1783101438811",
+    "subtotal": 4498,
+    "gst": 810,
+    "deliveryCharges": 0,
+    "total": 5308,
+    "status": "Ordered",
+    "createdAt": "2026-07-03T17:57:18.815Z",
+    "trackingHistory": [
+      {
+        "status": "Ordered",
+        "timestamp": "2026-07-03T17:57:18.815Z",
+        "description": "Your order has been placed successfully and is awaiting packaging."
+      }
+    ]
+  },
+  {
+    "id": "OD-1783154323546-2579",
+    "userId": "usr-customer",
+    "items": [
+      {
+        "productId": "bea-1",
+        "brand": "L'Oreal",
+        "name": "L'Oreal Paris Revitalift Hyaluronic Acid Serum",
+        "productName": "L'Oreal Paris Revitalift Hyaluronic Acid Serum",
+        "image": "https://tse1.mm.bing.net/th/id/OIP.cCIxD2BRIN1WVMzCxRPYRQHaHa?pid=Api&P=0&h=180",
+        "productImage": "https://tse1.mm.bing.net/th/id/OIP.cCIxD2BRIN1WVMzCxRPYRQHaHa?pid=Api&P=0&h=180",
+        "price": 799,
+        "quantity": 1,
+        "sellerName": "L'Oreal Beauty Store"
+      },
+      {
+        "productId": "bea-2",
+        "brand": "The Ordinary",
+        "name": "The Ordinary Niacinamide 10% + Zinc 1%",
+        "productName": "The Ordinary Niacinamide 10% + Zinc 1%",
+        "image": "https://tse1.mm.bing.net/th/id/OIP.wp4tLdLo0qRd1i-dEXX1KQHaKv?pid=Api&P=0&h=180",
+        "productImage": "https://tse1.mm.bing.net/th/id/OIP.wp4tLdLo0qRd1i-dEXX1KQHaKv?pid=Api&P=0&h=180",
+        "price": 585,
+        "quantity": 1,
+        "sellerName": "Flashtech Retail"
+      }
+    ],
+    "shippingAddress": {
+      "id": "addr-1",
+      "name": "John Doe",
+      "phone": "+91 9876543210",
+      "street": "123, Prestige Towers, MG Road",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "zipCode": "560001",
+      "type": "Home",
+      "isDefault": true
+    },
+    "paymentMethod": "cod",
+    "paymentId": "PAY-1783154323541",
+    "subtotal": 1384,
+    "couponApplied": {
+      "code": "SMART50",
+      "discount": 50
+    },
+    "gst": 240,
+    "deliveryCharges": 0,
+    "total": 1574,
+    "status": "Ordered",
+    "createdAt": "2026-07-04T08:38:43.546Z",
+    "trackingHistory": [
+      {
+        "status": "Ordered",
+        "timestamp": "2026-07-04T08:38:43.546Z",
+        "description": "Your order has been placed successfully and is awaiting packaging."
+      }
+    ]
+  },
+  {
+    "id": "OD-1783161598414-3822",
+    "userId": "usr-customer",
+    "items": [
+      {
+        "productId": "lap-5",
+        "brand": "Lenovo",
+        "name": "Lenovo IdeaPad Slim 3 (Intel i3, 8GB, 512GB SSD)",
+        "productName": "Lenovo IdeaPad Slim 3 (Intel i3, 8GB, 512GB SSD)",
+        "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=600&auto=format&fit=crop&q=80",
+        "productImage": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=600&auto=format&fit=crop&q=80",
+        "price": 33490,
+        "quantity": 1,
+        "sellerName": "RetailNet Store"
+      },
+      {
+        "productId": "lap-6",
+        "brand": "Apple",
+        "name": "MacBook Pro M3 (14-Inch, 16GB, 1TB SSD)",
+        "productName": "MacBook Pro M3 (14-Inch, 16GB, 1TB SSD)",
+        "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600&auto=format&fit=crop&q=80",
+        "productImage": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600&auto=format&fit=crop&q=80",
+        "price": 184900,
+        "quantity": 1,
+        "sellerName": "Appario Retail Pvt Ltd"
+      }
+    ],
+    "shippingAddress": {
+      "id": "addr-1",
+      "name": "John Doe",
+      "phone": "+91 9876543210",
+      "street": "123, Prestige Towers, MG Road",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "zipCode": "560001",
+      "type": "Home",
+      "isDefault": true
+    },
+    "paymentMethod": "cod",
+    "paymentId": "PAY-1783161598095",
+    "subtotal": 218390,
+    "gst": 39310,
+    "deliveryCharges": 0,
+    "total": 257700,
+    "status": "Ordered",
+    "createdAt": "2026-07-04T10:39:58.414Z",
+    "trackingHistory": [
+      {
+        "status": "Ordered",
+        "timestamp": "2026-07-04T10:39:58.414Z",
+        "description": "Your order has been placed successfully and is awaiting packaging."
+      }
+    ]
+  },
+  {
+    "id": "OD-1783169803247-9150",
+    "userId": "usr-customer",
+    "items": [
+      {
+        "productId": "bea-1",
+        "brand": "L'Oreal",
+        "name": "L'Oreal Paris Revitalift Hyaluronic Acid Serum",
+        "productName": "L'Oreal Paris Revitalift Hyaluronic Acid Serum",
+        "image": "https://tse1.mm.bing.net/th/id/OIP.cCIxD2BRIN1WVMzCxRPYRQHaHa?pid=Api&P=0&h=180",
+        "productImage": "https://tse1.mm.bing.net/th/id/OIP.cCIxD2BRIN1WVMzCxRPYRQHaHa?pid=Api&P=0&h=180",
+        "price": 799,
+        "quantity": 1,
+        "sellerName": "L'Oreal Beauty Store"
+      },
+      {
+        "productId": "bea-2",
+        "brand": "The Ordinary",
+        "name": "The Ordinary Niacinamide 10% + Zinc 1%",
+        "productName": "The Ordinary Niacinamide 10% + Zinc 1%",
+        "image": "https://tse1.mm.bing.net/th/id/OIP.wp4tLdLo0qRd1i-dEXX1KQHaKv?pid=Api&P=0&h=180",
+        "productImage": "https://tse1.mm.bing.net/th/id/OIP.wp4tLdLo0qRd1i-dEXX1KQHaKv?pid=Api&P=0&h=180",
+        "price": 585,
+        "quantity": 1,
+        "sellerName": "Flashtech Retail"
+      },
+      {
+        "productId": "bea-3",
+        "brand": "Cetaphil",
+        "name": "Cetaphil Gentle Skin Cleanser (250ml)",
+        "productName": "Cetaphil Gentle Skin Cleanser (250ml)",
+        "image": "https://tse1.mm.bing.net/th/id/OIP.Jj_mvuf1v8UpC6Pxoh-evgHaHa?pid=Api&P=0&h=180",
+        "productImage": "https://tse1.mm.bing.net/th/id/OIP.Jj_mvuf1v8UpC6Pxoh-evgHaHa?pid=Api&P=0&h=180",
+        "price": 380,
+        "quantity": 1,
+        "sellerName": "Cetaphil Wellness Store"
+      },
+      {
+        "productId": "bea-4",
+        "brand": "Maybelline",
+        "name": "Maybelline New York Lash Sensational Mascara",
+        "productName": "Maybelline New York Lash Sensational Mascara",
+        "image": "https://rich.skulibrary.com/productv2/LORE/Maybelline/B27958/ROW3-IMAGE1.jpg",
+        "productImage": "https://rich.skulibrary.com/productv2/LORE/Maybelline/B27958/ROW3-IMAGE1.jpg",
+        "price": 449,
+        "quantity": 1,
+        "sellerName": "FashionNet Retail"
+      }
+    ],
+    "shippingAddress": {
+      "id": "addr-1",
+      "name": "John Doe",
+      "phone": "+91 9876543210",
+      "street": "123, Prestige Towers, MG Road",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "zipCode": "560001",
+      "type": "Home",
+      "isDefault": true
+    },
+    "paymentMethod": "cod",
+    "paymentId": "PAY-1783169802926",
+    "subtotal": 2213,
+    "couponApplied": {
+      "code": "SMART50",
+      "discount": 50
+    },
+    "gst": 389,
+    "deliveryCharges": 0,
+    "total": 2552,
+    "status": "Ordered",
+    "createdAt": "2026-07-04T12:56:43.247Z",
+    "trackingHistory": [
+      {
+        "status": "Ordered",
+        "timestamp": "2026-07-04T12:56:43.247Z",
+        "description": "Your order has been placed successfully and is awaiting packaging."
+      }
+    ]
+  },
+  {
+    "id": "OD-1783172764465-7923",
+    "userId": "usr-customer",
+    "items": [
+      {
+        "productId": "wom-1",
+        "brand": "BIBA",
+        "name": "BIBA Women Cotton Anarkali Suit Set",
+        "productName": "BIBA Women Cotton Anarkali Suit Set",
+        "image": "https://www.biba.in/on/demandware.static/-/Sites-biba-product-catalog/default/dwe885f6af/images/ss24/skdrusticbuta9457ss24red_1.jpg",
+        "productImage": "https://www.biba.in/on/demandware.static/-/Sites-biba-product-catalog/default/dwe885f6af/images/ss24/skdrusticbuta9457ss24red_1.jpg",
+        "price": 2499,
+        "quantity": 1,
+        "sellerName": "BIBA Lifestyle Store"
+      },
+      {
+        "productId": "wom-2",
+        "brand": "Fabindia",
+        "name": "Fabindia Cotton Printed Straight Kurta",
+        "productName": "Fabindia Cotton Printed Straight Kurta",
+        "image": "https://assets.myntassets.com/h_200,w_200,c_fill,g_auto/h_1440,q_100,w_1080/v1/assets/images/21470860/2023/2/24/722c645e-644e-4513-bb67-161214555f571677240588784-Fabindia-Women-Kurtas-6841677240588204-1.jpg",
+        "productImage": "https://assets.myntassets.com/h_200,w_200,c_fill,g_auto/h_1440,q_100,w_1080/v1/assets/images/21470860/2023/2/24/722c645e-644e-4513-bb67-161214555f571677240588784-Fabindia-Women-Kurtas-6841677240588204-1.jpg",
+        "price": 1590,
+        "quantity": 1,
+        "sellerName": "Fabindia Handloom Store"
+      }
+    ],
+    "shippingAddress": {
+      "id": "addr-1",
+      "name": "John Doe",
+      "phone": "+91 9876543210",
+      "street": "123, Prestige Towers, MG Road",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "zipCode": "560001",
+      "type": "Home",
+      "isDefault": true
+    },
+    "paymentMethod": "cod",
+    "paymentId": "PAY-1783172764142",
+    "subtotal": 4089,
+    "couponApplied": {
+      "code": "SMART50",
+      "discount": 50
+    },
+    "gst": 727,
+    "deliveryCharges": 0,
+    "total": 4766,
+    "status": "Ordered",
+    "createdAt": "2026-07-04T13:46:04.465Z",
+    "trackingHistory": [
+      {
+        "status": "Ordered",
+        "timestamp": "2026-07-04T13:46:04.465Z",
+        "description": "Your order has been placed successfully and is awaiting packaging."
+      }
+    ]
+  }
+]

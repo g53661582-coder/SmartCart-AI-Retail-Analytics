@@ -1,0 +1,6 @@
+{
+  "name": "SmartCart",
+  "description": "A premium, production-ready, full-stack e-commerce website inspired by the India shopping experience, featuring local persistence, real-time filters, product specifications, interactive cart & checkout, full order history, and a modern Admin Dashboard.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
